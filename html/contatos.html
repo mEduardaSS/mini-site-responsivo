@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TechZone - Contato</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">TechZone ⚡</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuSite"
+                    aria-controls="menuSite" aria-expanded="false" aria-label="Abrir menu de navegação" title="Abrir menu de navegação">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Abrir menu de navegação</span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuSite">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contatos.html">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section class="row justify-content-center">
+            <div class="col-md-8">
+                <h2 class="text-center mb-4">Fale Conosco</h2>
+
+                <div id="mensagemRetorno" class="mt-3"></div>
+
+                <form id="formContato" class="p-4 border rounded shadow-sm bg-light">
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Nome Completo</label>
+                        <input type="text" class="form-control" id="nome" required minlength="3">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input type="email" class="form-control" id="email" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="telefone" class="form-label">Telefone</label>
+                        <input type="tel" class="form-control" id="telefone" placeholder="(XX) XXXXX-XXXX">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="interesse" class="form-label">Interesse</label>
+                        <select id="interesse" class="form-select" required>
+                            <option value="" selected disabled>Selecione uma categoria...</option>
+                            <option value="Notebooks">Notebooks</option>
+                            <option value="Redes">Redes e Internet</option>
+                            <option value="Celulares">Celulares</option>
+                            <option value="Acessórios">Acessórios</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label d-block">Preferência de Contato:</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="canal" id="canalEmail" value="Email"
+                                checked>
+                            <label class="form-check-label" for="canalEmail">E-mail</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="canal" id="canalWhats" value="WhatsApp">
+                            <label class="form-check-label" for="canalWhats">WhatsApp</label>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="mensagem" class="form-label">Mensagem</label>
+                        <textarea class="form-control" id="mensagem" rows="3" required></textarea>
+                    </div>
+
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="checkTermos" required>
+                        <label class="form-check-label" for="checkTermos">Concordo com a política de
+                            privacidade.</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <p>&copy; 2025 TechZone.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
